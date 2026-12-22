@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6931117461272371,
+  "balanced_accuracy": 0.5328404585878067,
+  "macro_f1": 0.4869851912923114,
+  "weighted_f1": 0.7224395617653139,
+  "accuracy_ci95": [
+    0.6038625538462866,
+    0.7789070154169044
+  ],
+  "balanced_accuracy_ci95": [
+    0.40094184579613057,
+    0.6458575935928348
+  ],
+  "macro_f1_ci95": [
+    0.3889185877758526,
+    0.5825945969237967
+  ],
+  "weighted_f1_ci95": [
+    0.6473377159594506,
+    0.792509673622649
+  ],
+  "model": "vit_base_patch16_224",
+  "seed": 42,
+  "test_images": 13298,
+  "test_participants": 52,
+  "best_epoch": 1,
+  "runtime_seconds": 3185.4799551963806,
+  "training_budget_epochs": 12,
+  "head_epochs": 1,
+  "batch_per_gpu": 8,
+  "world_size": 2,
+  "head_lr": 0.0002,
+  "full_lr": 2e-05,
+  "validation_selection": "minimum validation weighted cross-entropy",
+  "architecture_comparison": "complete pipelines with shared common resolution and budget"
+}

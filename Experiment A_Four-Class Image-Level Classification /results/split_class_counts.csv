@@ -1,0 +1,13 @@
+split,label,images,participants
+test,Mild Dementia,751,21
+test,Moderate Dementia,73,2
+test,Non Demented,10083,266
+test,Very mild Dementia,2059,58
+train,Mild Dementia,3501,21
+train,Moderate Dementia,342,2
+train,Non Demented,47055,266
+train,Very mild Dementia,9607,58
+val,Mild Dementia,750,21
+val,Moderate Dementia,73,2
+val,Non Demented,10084,266
+val,Very mild Dementia,2059,58

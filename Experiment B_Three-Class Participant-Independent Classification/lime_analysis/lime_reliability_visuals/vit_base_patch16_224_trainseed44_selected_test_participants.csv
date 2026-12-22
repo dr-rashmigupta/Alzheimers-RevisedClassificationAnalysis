@@ -1,0 +1,10 @@
+path,filename,participant_id,label,status,sha256,error,split,target
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Mild Dementia/OAS1_0073_MR1_mpr-3_100.jpg,OAS1_0073_MR1_mpr-3_100.jpg,OAS1_0073,Mild Dementia,valid,85a2bb3aab92a63c4acc9ba24a509c2000b4e18119a0ad60e1503fcc89682120,,test,0
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Mild Dementia/OAS1_0185_MR1_mpr-3_100.jpg,OAS1_0185_MR1_mpr-3_100.jpg,OAS1_0185,Mild Dementia,valid,a4dfd96b738cd797c844aebf3cfa81919027b35244250e3fc5bcfe95cd4e72ed,,test,0
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Mild Dementia/OAS1_0268_MR1_mpr-3_100.jpg,OAS1_0268_MR1_mpr-3_100.jpg,OAS1_0268,Mild Dementia,valid,0dea5898d6e90a6374d0ff9724bf0b381310d2df666bab3a50fb89ad3808fe35,,test,0
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Non Demented/OAS1_0005_MR1_mpr-3_100.jpg,OAS1_0005_MR1_mpr-3_100.jpg,OAS1_0005,Non Demented,valid,4bc771d8fafc64625b10326362b787c70123fa69612a228ff60bd23cc67f7977,,test,1
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Non Demented/OAS1_0018_MR1_mpr-3_100.jpg,OAS1_0018_MR1_mpr-3_100.jpg,OAS1_0018,Non Demented,valid,8b12947a0cccd5c295b507ad08ce928852ff8450abaf6726b9829d3109f37587,,test,1
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Non Demented/OAS1_0019_MR1_mpr-3_100.jpg,OAS1_0019_MR1_mpr-3_100.jpg,OAS1_0019,Non Demented,valid,c80a6f2e724778973df88cfe3b6067366eacf70f24c07c901047ceb7fded12fd,,test,1
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Very mild Dementia/OAS1_0084_MR1_mpr-3_100.jpg,OAS1_0084_MR1_mpr-3_100.jpg,OAS1_0084,Very mild Dementia,valid,08fc66ea04ae08bb95a965257fe258c3c2080009754a6d8903c23d730a1366e6,,test,2
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Very mild Dementia/OAS1_0120_MR1_mpr-3_100.jpg,OAS1_0120_MR1_mpr-3_100.jpg,OAS1_0120,Very mild Dementia,valid,3a9ac662a9370324e920e77d9322743ea75d758b74ea432797f67e5b9af3fe33,,test,2
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Very mild Dementia/OAS1_0233_MR1_mpr-3_100.jpg,OAS1_0233_MR1_mpr-3_100.jpg,OAS1_0233,Very mild Dementia,valid,3eefb36e3f0fc4bd52dcee4829bf9aae1a63888562dd9840c2a10c3668745ce1,,test,2

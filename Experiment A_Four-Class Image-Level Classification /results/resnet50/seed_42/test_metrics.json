@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.9923646459972235,
+  "balanced_accuracy": 0.9945500307621582,
+  "macro_f1": 0.9845796064853656,
+  "weighted_f1": 0.9924061363194433,
+  "model": "resnet50",
+  "seed": 42,
+  "test_images": 12966,
+  "test_participants": 347,
+  "best_epoch": 12,
+  "runtime_seconds": 3849.142499446869,
+  "training_budget_epochs": 12,
+  "head_epochs": 1,
+  "batch_per_gpu": 8,
+  "world_size": 2,
+  "head_lr": 0.0002,
+  "full_lr": 2e-05,
+  "validation_selection": "minimum validation weighted cross-entropy",
+  "architecture_comparison": "four-class image-level pipelines, common resolution and training budget",
+  "evaluation_warning": "LEAKAGE-PRONE image-level split; NOT participant-independent"
+}

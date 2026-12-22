@@ -1,0 +1,24 @@
+{
+  "data_root": "/kaggle/input/datasets",
+  "output": "/kaggle/working/oasis_imagelevel_baseline_results",
+  "seeds": [
+    42
+  ],
+  "split_seed": 42,
+  "epochs": 12,
+  "head_epochs": 1,
+  "patience": 5,
+  "batch_per_gpu": 8,
+  "workers": 3,
+  "lr": 2e-05,
+  "head_lr": 0.0002,
+  "weight_decay": 0.0001,
+  "bootstrap_reps": 1000,
+  "integrity_workers": 8,
+  "models": [
+    "vit_base_patch16_224"
+  ],
+  "audit_only": false,
+  "reuse_audit": true,
+  "skip_hashes": false
+}

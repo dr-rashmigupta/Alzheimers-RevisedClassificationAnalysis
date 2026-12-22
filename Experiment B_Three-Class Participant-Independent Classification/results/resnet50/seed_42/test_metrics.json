@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6664912016844639,
+  "balanced_accuracy": 0.5499107110968249,
+  "macro_f1": 0.48516644359715383,
+  "weighted_f1": 0.7158769726575415,
+  "accuracy_ci95": [
+    0.5662344875134059,
+    0.7653090493371572
+  ],
+  "balanced_accuracy_ci95": [
+    0.4128517676933608,
+    0.6584992162323104
+  ],
+  "macro_f1_ci95": [
+    0.39580489069267427,
+    0.5749221932113167
+  ],
+  "weighted_f1_ci95": [
+    0.6335629544019843,
+    0.7912628338985586
+  ],
+  "model": "resnet50",
+  "seed": 42,
+  "test_images": 13298,
+  "test_participants": 52,
+  "best_epoch": 2,
+  "runtime_seconds": 2275.6304869651794,
+  "training_budget_epochs": 12,
+  "head_epochs": 1,
+  "batch_per_gpu": 8,
+  "world_size": 2,
+  "head_lr": 0.0002,
+  "full_lr": 2e-05,
+  "validation_selection": "minimum validation weighted cross-entropy",
+  "architecture_comparison": "complete pipelines with shared common resolution and budget"
+}

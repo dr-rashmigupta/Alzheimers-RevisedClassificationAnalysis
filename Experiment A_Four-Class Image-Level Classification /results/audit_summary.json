@@ -1,0 +1,41 @@
+{
+  "design": "RECONSTRUCTED IMAGE-LEVEL baseline; not participant-independent",
+  "not_exact_historical_reconstruction": true,
+  "reconstruction_reason": "Original unsorted os.listdir file enumeration was not retained",
+  "source_root": "/kaggle/input/datasets",
+  "split_seed": 42,
+  "classes": [
+    "Mild Dementia",
+    "Moderate Dementia",
+    "Non Demented",
+    "Very mild Dementia"
+  ],
+  "candidate_images": 86437,
+  "invalid_image_exclusions": 0,
+  "final_images": 86437,
+  "split_images": {
+    "train": 60505,
+    "val": 12966,
+    "test": 12966
+  },
+  "split_participants": {
+    "train": 347,
+    "val": 347,
+    "test": 347
+  },
+  "unique_source_participants": 347,
+  "pairwise_participant_overlaps": {
+    "train_vs_val": 347,
+    "train_vs_test": 347,
+    "val_vs_test": 347
+  },
+  "labels": {
+    "0": "Mild Dementia",
+    "1": "Moderate Dementia",
+    "2": "Non Demented",
+    "3": "Very mild Dementia"
+  },
+  "content_hash_audit_enabled": true,
+  "image_level_data_leakage_detected": true,
+  "conclusion_warning": "Test metrics from this split are not independent participant-level generalization."
+}

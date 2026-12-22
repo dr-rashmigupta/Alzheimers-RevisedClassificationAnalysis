@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.999537251272559,
+  "balanced_accuracy": 0.9995613628833089,
+  "macro_f1": 0.9995613628833089,
+  "weighted_f1": 0.999537251272559,
+  "model": "vit_base_patch16_224",
+  "seed": 42,
+  "test_images": 12966,
+  "test_participants": 347,
+  "best_epoch": 11,
+  "runtime_seconds": 5943.556106090546,
+  "training_budget_epochs": 12,
+  "head_epochs": 1,
+  "batch_per_gpu": 8,
+  "world_size": 2,
+  "head_lr": 0.0002,
+  "full_lr": 2e-05,
+  "validation_selection": "minimum validation weighted cross-entropy",
+  "architecture_comparison": "four-class image-level pipelines, common resolution and training budget",
+  "evaluation_warning": "LEAKAGE-PRONE image-level split; NOT participant-independent"
+}

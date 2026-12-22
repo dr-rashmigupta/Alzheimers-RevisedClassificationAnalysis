@@ -1,0 +1,2 @@
+model,n_runs,accuracy_mean,accuracy_sd,balanced_accuracy_mean,balanced_accuracy_sd,macro_f1_mean,macro_f1_sd,test_images,test_participants
+vit_base_patch16_224,1,0.999537251272559,,0.9995613628833089,,0.9995613628833089,,12966,347

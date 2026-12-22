@@ -1,0 +1,65 @@
+W1214 13:11:54.554000 404 torch/distributed/run.py:851] 
+W1214 13:11:54.554000 404 torch/distributed/run.py:851] *****************************************
+W1214 13:11:54.554000 404 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1214 13:11:54.554000 404 torch/distributed/run.py:851] *****************************************
+PyTorch 2.11.0+cu130, timm 1.0.30; WORLD_SIZE=2; device=cuda:0
+GPU 0: Tesla T4
+GPU 1: Tesla T4
+Reusing image-level baseline manifest: /kaggle/working/oasis_imagelevel_baseline_results/participant_grouped_primary_manifest.csv
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1214 13:12:00.860767917 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+vit_base_patch16_224 seed=42 epoch=1/12 train_loss=0.8410 val_loss=0.9894 val_macro_f1=0.5381
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:900.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:900.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+vit_base_patch16_224 seed=42 epoch=2/12 train_loss=0.4464 val_loss=0.4655 val_macro_f1=0.7942
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=3/12 train_loss=0.1135 val_loss=0.0726 val_macro_f1=0.9174
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=4/12 train_loss=0.0702 val_loss=0.0434 val_macro_f1=0.9841
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=5/12 train_loss=0.0516 val_loss=0.0143 val_macro_f1=0.9851
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=6/12 train_loss=0.0394 val_loss=0.0143 val_macro_f1=0.9929
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=7/12 train_loss=0.0333 val_loss=0.0083 val_macro_f1=0.9984
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=8/12 train_loss=0.0254 val_loss=0.0015 val_macro_f1=0.9975
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=9/12 train_loss=0.0300 val_loss=0.0018 val_macro_f1=0.9995
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=10/12 train_loss=0.0228 val_loss=0.0024 val_macro_f1=0.9894
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=11/12 train_loss=0.0213 val_loss=0.0009 val_macro_f1=0.9994
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+vit_base_patch16_224 seed=42 epoch=12/12 train_loss=0.0201 val_loss=0.0030 val_macro_f1=0.9995
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+FINAL vit_base_patch16_224 seed=42: {'accuracy': 0.999537251272559, 'balanced_accuracy': 0.9995613628833089, 'macro_f1': 0.9995613628833089, 'weighted_f1': 0.999537251272559, 'model': 'vit_base_patch16_224', 'seed': 42, 'test_images': 12966, 'test_participants': 347, 'best_epoch': 11, 'runtime_seconds': 5943.556106090546, 'training_budget_epochs': 12, 'head_epochs': 1, 'batch_per_gpu': 8, 'world_size': 2, 'head_lr': 0.0002, 'full_lr': 2e-05, 'validation_selection': 'minimum validation weighted cross-entropy', 'architecture_comparison': 'four-class image-level pipelines, common resolution and training budget', 'evaluation_warning': 'LEAKAGE-PRONE image-level split; NOT participant-independent'}
+/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+
+MODEL COMPARISON (RECONSTRUCTED LEAKAGE-PRONE IMAGE SPLIT):
+                       n_runs  accuracy_mean  accuracy_sd  balanced_accuracy_mean  balanced_accuracy_sd  macro_f1_mean  macro_f1_sd  test_images  test_participants
+model                                                                                                                                                             
+vit_base_patch16_224       1       0.999537          NaN                0.999561                   NaN       0.999561          NaN        12966                347
+
+WARNING: images may share participants between train and test; no participant-independent generalization or clinical validity may be inferred.

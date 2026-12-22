@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6467137915476011,
+  "balanced_accuracy": 0.48507803850137504,
+  "macro_f1": 0.44195475525254185,
+  "weighted_f1": 0.6947365340074663,
+  "accuracy_ci95": [
+    0.5547814661510811,
+    0.7348238689540976
+  ],
+  "balanced_accuracy_ci95": [
+    0.37853894415957606,
+    0.5766623021600983
+  ],
+  "macro_f1_ci95": [
+    0.3674527750790256,
+    0.5162861383476495
+  ],
+  "weighted_f1_ci95": [
+    0.6208506511182889,
+    0.7660583480765897
+  ],
+  "model": "vgg19",
+  "seed": 42,
+  "test_images": 13298,
+  "test_participants": 52,
+  "best_epoch": 1,
+  "runtime_seconds": 4931.925830602646,
+  "training_budget_epochs": 12,
+  "head_epochs": 1,
+  "batch_per_gpu": 8,
+  "world_size": 2,
+  "head_lr": 0.0002,
+  "full_lr": 2e-05,
+  "validation_selection": "minimum validation weighted cross-entropy",
+  "architecture_comparison": "complete pipelines with shared common resolution and budget"
+}

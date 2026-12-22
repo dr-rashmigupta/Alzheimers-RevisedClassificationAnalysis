@@ -1,0 +1,38 @@
+{
+  "source_root": "/kaggle/input/datasets",
+  "split_seed": 42,
+  "primary_classes": [
+    "Mild Dementia",
+    "Non Demented",
+    "Very mild Dementia"
+  ],
+  "excluded_primary_class": "Moderate Dementia",
+  "excluded_primary_reason": "Participant sample too small for three-way grouped evaluation",
+  "candidate_images": 86437,
+  "invalid_image_exclusions": 0,
+  "cross_participant_duplicate_hashes": 0,
+  "within_participant_duplicate_image_exclusions": 0,
+  "content_hash_audit_enabled": true,
+  "final_primary_images": 85949,
+  "participants_in_primary": 345,
+  "split_images": {
+    "train": 59292,
+    "val": 13359,
+    "test": 13298
+  },
+  "split_participants": {
+    "train": 241,
+    "val": 52,
+    "test": 52
+  },
+  "pairwise_participant_overlaps": {
+    "train_vs_val": 0,
+    "train_vs_test": 0,
+    "val_vs_test": 0
+  },
+  "labels": {
+    "0": "Mild Dementia",
+    "1": "Non Demented",
+    "2": "Very mild Dementia"
+  }
+}

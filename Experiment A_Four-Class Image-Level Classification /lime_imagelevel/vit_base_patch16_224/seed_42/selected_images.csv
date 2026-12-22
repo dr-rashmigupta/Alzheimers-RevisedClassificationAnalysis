@@ -1,0 +1,9 @@
+path,participant_id,label,target,prediction,predicted_class,prob_Mild_Dementia,prob_Moderate_Dementia,prob_Non_Demented,prob_Very_mild_Dementia
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Mild Dementia/OAS1_0052_MR1_mpr-3_147.jpg,OAS1_0052,Mild Dementia,0,0,Mild Dementia,0.99999737739563,3.4590382114174645e-08,1.903383349599608e-06,6.55227154311433e-07
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Mild Dementia/OAS1_0291_MR1_mpr-2_116.jpg,OAS1_0291,Mild Dementia,0,0,Mild Dementia,0.9999994039535522,1.7294139809109765e-07,2.516282506803691e-07,1.27021834828156e-07
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Moderate Dementia/OAS1_0351_MR1_mpr-1_159.jpg,OAS1_0351,Moderate Dementia,1,1,Moderate Dementia,4.782260698554808e-10,1.0,1.6209809050593547e-09,2.029198364894569e-09
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Moderate Dementia/OAS1_0308_MR1_mpr-3_154.jpg,OAS1_0308,Moderate Dementia,1,1,Moderate Dementia,2.3405076987614848e-08,0.9999996423721312,2.9418328040264896e-07,2.5405970660585808e-08
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Non Demented/OAS1_0133_MR1_mpr-3_122.jpg,OAS1_0133,Non Demented,2,2,Non Demented,1.260504745914659e-06,1.0846646546269769e-05,0.9999860525131226,1.7810718873079168e-06
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Non Demented/OAS1_0323_MR1_mpr-4_126.jpg,OAS1_0323,Non Demented,2,2,Non Demented,1.5993998658814237e-07,1.0929913969448537e-06,0.999970316886902,2.851698445738293e-05
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Very mild Dementia/OAS1_0286_MR1_mpr-3_148.jpg,OAS1_0286,Very mild Dementia,3,3,Very mild Dementia,4.84007181000834e-08,1.6341802222541446e-07,1.0490985005162656e-06,0.9999988079071044
+/kaggle/input/datasets/ninadaithal/imagesoasis/Data/Very mild Dementia/OAS1_0060_MR1_mpr-1_119.jpg,OAS1_0060,Very mild Dementia,3,3,Very mild Dementia,7.468458534276578e-06,1.1343641745042987e-05,0.0001156345388153,0.9998655319213868

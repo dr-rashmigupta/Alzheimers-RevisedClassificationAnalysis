@@ -1,0 +1,9 @@
+                    precision    recall  f1-score   support
+
+     Mild Dementia     0.1153    0.3661    0.1753       732
+      Non Demented     0.9352    0.7067    0.8050     10370
+Very mild Dementia     0.4039    0.5770    0.4752      2196
+
+          accuracy                         0.6665     13298
+         macro avg     0.4848    0.5499    0.4852     13298
+      weighted avg     0.8023    0.6665    0.7159     13298
